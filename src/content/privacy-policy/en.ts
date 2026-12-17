@@ -66,7 +66,7 @@ export const privacyPolicy: PrivacyPolicy = {
     {
       heading: "Ads",
       paragraphs: [
-        "The game is not designed to show ads that interrupt play. If the game shows ads, they will be rewarded ads, which you choose to watch in exchange for an in-game benefit, provided by Google AdMob.",
+        "The game is not designed to show ads that interrupt play. If the game shows ads, they will be rewarded ads, which you choose to watch in exchange for an in-game benefit, or ads marked \"Sponsored\" among the posts of the game's social feed. Both are provided by Google AdMob.",
         "In that case, Google AdMob may collect your device's advertising identifier (the IDFA on iOS or the advertising ID on Android), your IP address and technical information about the device, to show ads, measure their results and prevent fraud. On iOS, the advertising identifier is only used if you allow it in the system's tracking prompt. Where the law requires it, we will ask for your consent before showing personalized ads.",
         "You can limit the use of the advertising identifier at any time: on iOS, in Settings > Privacy & Security > Tracking; on Android, in Google's ad settings, where you can also delete or reset it.",
       ],
@@ -81,7 +81,7 @@ export const privacyPolicy: PrivacyPolicy = {
         "RevenueCat (purchase management): https://www.revenuecat.com/privacy",
         "Apple App Store (downloads, payments and purchases on iOS): https://www.apple.com/legal/privacy/",
         "Google Play (downloads, payments and purchases on Android): https://policies.google.com/privacy",
-        "Google AdMob (rewarded ads, if the game shows ads): https://policies.google.com/technologies/ads",
+        "Google AdMob (ads, if the game shows them): https://policies.google.com/technologies/ads",
       ],
       after: [
         "We don't sell your personal data, and we only share it with these services, for the purposes described here, or when the law or an authority requires it.",

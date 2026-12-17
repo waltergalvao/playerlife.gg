@@ -66,7 +66,7 @@ export const privacyPolicy: PrivacyPolicy = {
     {
       heading: "Anúncios",
       paragraphs: [
-        "O jogo não é feito para ter anúncios que interrompem o jogo. Se o jogo mostrar anúncios, eles serão anúncios com recompensa, que você escolhe assistir em troca de um benefício no jogo, fornecidos pelo Google AdMob.",
+        "O jogo não é feito para ter anúncios que interrompem o jogo. Se o jogo mostrar anúncios, eles serão anúncios com recompensa, que você escolhe assistir em troca de um benefício no jogo, ou anúncios marcados como \"Patrocinado\" entre os posts da rede social do jogo. Os dois tipos são fornecidos pelo Google AdMob.",
         "Nesse caso, o Google AdMob pode coletar o identificador de publicidade do aparelho (o IDFA no iOS ou o ID de publicidade no Android), o endereço IP e informações técnicas do aparelho, para mostrar anúncios, medir seus resultados e evitar fraudes. No iOS, o identificador de publicidade só é usado se você permitir no aviso de rastreamento do sistema. Onde a lei exigir, pediremos seu consentimento antes de mostrar anúncios personalizados.",
         "Você pode limitar o uso do identificador de publicidade a qualquer momento: no iOS, em Ajustes > Privacidade e Segurança > Rastreamento; no Android, nas configurações de anúncios do Google, onde também é possível apagá-lo ou redefini-lo.",
       ],
@@ -81,7 +81,7 @@ export const privacyPolicy: PrivacyPolicy = {
         "RevenueCat (gestão de compras): https://www.revenuecat.com/privacy",
         "Apple App Store (download, pagamentos e compras no iOS): https://www.apple.com/br/legal/privacy/",
         "Google Play (download, pagamentos e compras no Android): https://policies.google.com/privacy",
-        "Google AdMob (anúncios com recompensa, se o jogo mostrar anúncios): https://policies.google.com/technologies/ads",
+        "Google AdMob (anúncios, se o jogo mostrar): https://policies.google.com/technologies/ads",
       ],
       after: [
         "Não vendemos seus dados pessoais e só os compartilhamos com esses serviços, para as finalidades descritas aqui, ou quando a lei ou uma autoridade exigir.",
