@@ -1,7 +1,13 @@
-export const SITE_URL = "https://vidadejogador.com";
+/** With `www`: the bare domain and vidadejogador.com both redirect here. */
+export const SITE_URL = "https://www.playerlife.gg";
 
-export const PLAY_STORE_URL =
-  "https://play.google.com/store/apps/details?id=com.pcpocketgames.playerlife";
+/**
+ * The game is in closed testing, so its listing isn't public and the link would
+ * open an error page. At launch:
+ * `https://play.google.com/store/apps/details?id=com.playerlifegames.football`.
+ * Until then the button reads "coming soon".
+ */
+export const PLAY_STORE_URL: string | null = null;
 
 /**
  * The App Store link needs the app's numeric id (`https://apps.apple.com/app/id<number>`),
@@ -16,4 +22,4 @@ export const CONTACT_EMAIL = "contato@vidadejogador.com";
 export const DEVELOPER_NAME = "PC Pocket Games";
 
 /** The privacy policy's "last updated" date. */
-export const PRIVACY_UPDATED = "2026-11-20";
+export const PRIVACY_UPDATED = "2026-12-16";

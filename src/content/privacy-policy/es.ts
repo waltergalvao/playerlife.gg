@@ -66,7 +66,7 @@ export const privacyPolicy: PrivacyPolicy = {
     {
       heading: "Anuncios",
       paragraphs: [
-        "El juego no está pensado para mostrar anuncios que interrumpan la partida. Si el juego muestra anuncios, serán anuncios con recompensa, que tú eliges ver a cambio de un beneficio en el juego, ofrecidos por Google AdMob.",
+        "El juego no está pensado para mostrar anuncios que interrumpan la partida. Si el juego muestra anuncios, serán anuncios con recompensa, que tú eliges ver a cambio de un beneficio en el juego, o anuncios marcados como \"Patrocinado\" entre las publicaciones de la red social del juego. Ambos tipos son ofrecidos por Google AdMob.",
         "En ese caso, Google AdMob puede recopilar el identificador de publicidad del dispositivo (el IDFA en iOS o el ID de publicidad en Android), la dirección IP e información técnica del dispositivo, para mostrar anuncios, medir sus resultados y prevenir fraudes. En iOS, el identificador de publicidad solo se usa si lo permites en el aviso de rastreo del sistema. Donde la ley lo exija, te pediremos tu consentimiento antes de mostrar anuncios personalizados.",
         "Puedes limitar el uso del identificador de publicidad en cualquier momento: en iOS, en Configuración > Privacidad y seguridad > Rastreo; en Android, en la configuración de anuncios de Google, donde también puedes borrarlo o restablecerlo.",
       ],
@@ -81,7 +81,7 @@ export const privacyPolicy: PrivacyPolicy = {
         "RevenueCat (gestión de compras): https://www.revenuecat.com/privacy",
         "Apple App Store (descarga, pagos y compras en iOS): https://www.apple.com/legal/privacy/",
         "Google Play (descarga, pagos y compras en Android): https://policies.google.com/privacy",
-        "Google AdMob (anuncios con recompensa, si el juego muestra anuncios): https://policies.google.com/technologies/ads",
+        "Google AdMob (anuncios, si el juego los muestra): https://policies.google.com/technologies/ads",
       ],
       after: [
         "No vendemos tus datos personales y solo los compartimos con estos servicios, para los fines descritos aquí, o cuando la ley o una autoridad lo exija.",
